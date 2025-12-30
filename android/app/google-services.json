@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "996150301902",
+    "project_id": "login-with-c9012",
+    "storage_bucket": "login-with-c9012.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:996150301902:android:c65830a30db00559fbac9f",
+        "android_client_info": {
+          "package_name": "com.example.myapp"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAyL4umVaCukwUTy65htIAEN_4VFeAK4E8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
